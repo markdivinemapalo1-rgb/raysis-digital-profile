@@ -1,0 +1,9 @@
+RAYSIS DIGITAL PROFILE — GALLERY IMAGE ASSETS
+
+Upload all 14 JPG files in this ZIP to the ROOT of the GitHub repository:
+markdivinemapalo1-rgb/raysis-digital-profile
+
+Do not create a subfolder. The website update will reference these filenames directly.
+
+The files beginning with project- are cropped from the original Raysis Public Company Profile and represent the projects shown there.
+The files beginning with visual- are AI-generated illustrative visuals for service capabilities. They are not photographs of completed Raysis projects.
