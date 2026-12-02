@@ -76,6 +76,18 @@ main>section>.wrap{width:min(1160px,90%)}
 .profile-page-links a:hover{border-color:var(--blue);color:var(--blue)}
 @media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card img{height:205px}}
 @media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-card img{height:230px}.gallery-filters{justify-content:flex-start}.gallery-filter{padding:8px 12px}}
+
+/* Original company profile image viewer */
+.profile-image-viewer{position:fixed;inset:0;z-index:99999;background:rgba(5,16,35,.96);display:none;align-items:center;justify-content:center;padding:76px 22px 28px}
+.profile-image-viewer.is-open{display:flex}
+.profile-image-viewer img{display:block;max-width:min(100%,1100px);max-height:calc(100vh - 130px);width:auto;height:auto;object-fit:contain;box-shadow:0 18px 60px rgba(0,0,0,.45);background:#fff}
+.profile-viewer-top{position:absolute;top:18px;right:22px;display:flex;gap:10px;align-items:center}
+.profile-viewer-close,.profile-viewer-back{border:1px solid rgba(255,255,255,.65);background:#fff;color:#092b5b;border-radius:7px;padding:11px 16px;font-weight:800;cursor:pointer}
+.profile-viewer-close{font-size:22px;line-height:1;padding:7px 13px}
+.profile-viewer-close:hover,.profile-viewer-back:hover{background:var(--yellow);border-color:var(--yellow)}
+.profile-viewer-caption{position:absolute;top:25px;left:24px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.3px}
+body.viewer-open{overflow:hidden}
+@media(max-width:600px){.profile-image-viewer{padding:70px 10px 18px}.profile-image-viewer img{max-height:calc(100vh - 105px)}.profile-viewer-caption{top:25px;left:12px;font-size:12px}.profile-viewer-top{top:12px;right:10px}.profile-viewer-back{padding:9px 11px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -124,7 +136,7 @@ main>section>.wrap{width:min(1160px,90%)}
 <figure class="project-card illustrative" data-category="illustrative print"><img loading="lazy" src="visual-large-format-printing.jpg" alt="Illustrative large-format printing capability"><figcaption><span class="project-type">Illustrative Capability</span><b>Large-Format Printing</b><span>Illustrative visual of wide-format print production.</span></figcaption></figure>
 </div>
 <p class="gallery-note"><b>Image note:</b> Project examples and illustrative capability visuals are labelled separately. Illustrative visuals demonstrate service possibilities and are not presented as verified completed client projects.</p>
-<div class="profile-pages"><h3>Original Company Profile Illustrations</h3><p>Browse the original profile pages for additional context on Raysis services, experience and branch operations.</p><div class="profile-page-links"><a href="raysis-client-experience.jpg" target="_blank" rel="noopener">Client Experience</a><a href="raysis-project-gallery.jpg" target="_blank" rel="noopener">Original Project Gallery</a><a href="raysis-services-creative-printing.jpg" target="_blank" rel="noopener">Creative & Printing Services</a><a href="raysis-services-specialty-finishing.jpg" target="_blank" rel="noopener">Specialty & Finishing</a></div></div>
+<div class="profile-pages"><h3>Original Company Profile Illustrations</h3><p>Open any original profile page in a full-screen viewer. Use the close button or Back to gallery to return here.</p><div class="profile-page-links"><a href="raysis-client-experience.jpg" class="profile-image-open">Client Experience</a><a href="raysis-project-gallery.jpg" class="profile-image-open">Original Project Gallery</a><a href="raysis-services-creative-printing.jpg" class="profile-image-open">Creative & Printing Services</a><a href="raysis-services-specialty-finishing.jpg" class="profile-image-open">Specialty & Finishing</a></div></div>
 </div></section>
 <section class="section" id="our-aim"><div class="wrap"><div class="section-head"><div class="kicker">Our Aim</div><h2>Solutions That Help Businesses Grow</h2><p>Three business solutions highlighted in the Raysis company promotional profile.</p></div><div class="service-grid"><article class="service"><span class="num">01</span><h3>Innovative Solution</h3><p>Providing solutions that help businesses increase their position in the market and drive long-term success through memorable brand identities and effective communication.</p></article><article class="service"><span class="num">02</span><h3>Marketing Solution</h3><p>A brand marketing solution that enables businesses to develop, manage and promote their brand to prospects.</p></article><article class="service"><span class="num">03</span><h3>Business Solution</h3><p>A planned approach to shaping the perceptions, emotions and experiences associated with a company, product or service.</p></article></div></div></section>
 <section class="section soft"><div class="wrap"><div class="world"><div><div class="eyebrow">Our worldwide initiative</div><h2>Local presence. Global sourcing mindset.</h2><p>Our “Worldwide” initiative ensures that we are not just local players, but global thinkers, sourcing the best products from international markets to bring home to Zambia. At Raysis General Dealers, we believe that your business’s success is our success. We invite you to partner with us as we continue to move the world, one delivery at a time.</p></div><div class="world-mark">◎</div></div></div></section>
@@ -134,7 +146,16 @@ main>section>.wrap{width:min(1160px,90%)}
 <footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand"><img src="raysis_google_maps_logo_250x250.png" alt="Raysis logo"><div><b>RAYSIS GENERAL DEALERS</b><br><small>Established 2022</small></div></div><p>Multi-sector trading, supply, printing and branding solutions across Zambia and the surrounding regions.</p></div><div><h3>Explore</h3><p><a href="#about">About Raysis</a></p><p><a href="#services">Services</a></p><p><a href="#experience">Client experience</a></p><p><a href="#gallery">Pictorial gallery</a></p></div><div><h3>Contact our branches</h3><p>Mansa: +260 770 247 490</p><p><a href="mailto:markdivinemapalo1@gmail.com">markdivinemapalo1@gmail.com</a></p><p>Chinsali: +260 978 991 431</p><p><a href="mailto:Silwimbaraymond00@gmail.com">Silwimbaraymond00@gmail.com</a></p><p><a href="https://wa.me/260770247490" target="_blank" rel="noopener">WhatsApp Mansa</a></p><p><a href="https://wa.me/260978991431" target="_blank" rel="noopener">WhatsApp Chinsali</a></p></div></div><div class="copyright">© 2026 Raysis General Dealers. All rights reserved.</div></div></footer>
 <a class="floating-wa" href="https://wa.me/260770247490?text=Hello%20Raysis%2C%20I%20am%20enquiring%20about%20your%20services." target="_blank" rel="noopener" aria-label="Contact Raysis on WhatsApp">WhatsApp us</a>
 
-<div class="scroll-progress" aria-hidden="true"></div>
+
+<div class="profile-image-viewer" id="profileImageViewer" role="dialog" aria-modal="true" aria-label="Original company profile image viewer" aria-hidden="true">
+ <div class="profile-viewer-caption" id="profileViewerCaption">Raysis General Dealers · Company Profile</div>
+ <div class="profile-viewer-top">
+  <button type="button" class="profile-viewer-back" id="profileViewerBack">← Back to gallery</button>
+  <button type="button" class="profile-viewer-close" id="profileViewerClose" aria-label="Close image viewer">×</button>
+ </div>
+ <img id="profileViewerImage" src="" alt="Original Raysis company profile page">
+</div>
+\n<div class="scroll-progress" aria-hidden="true"></div>
 <nav class="page-dots" aria-label="Page sections">
 <a href="#home" aria-label="Home"></a><a href="#about" aria-label="About"></a><a href="#vision" aria-label="Vision and values"></a><a href="#services" aria-label="Services"></a><a href="#experience" aria-label="Experience"></a><a href="#gallery" aria-label="Gallery"></a><a href="#our-aim" aria-label="Our aim"></a><a href="#branches" aria-label="Branches"></a>
 </nav>
@@ -184,6 +205,43 @@ main>section>.wrap{width:min(1160px,90%)}
    card.hidden=filter!=='all'&&!categories.includes(filter);
   });
  }));
+})();
+</script>
+
+<script>
+(function(){
+ const viewer=document.getElementById('profileImageViewer');
+ const image=document.getElementById('profileViewerImage');
+ const caption=document.getElementById('profileViewerCaption');
+ const close=document.getElementById('profileViewerClose');
+ const back=document.getElementById('profileViewerBack');
+ let previousFocus=null;
+ function closeViewer(){
+  viewer.classList.remove('is-open');
+  viewer.setAttribute('aria-hidden','true');
+  document.body.classList.remove('viewer-open');
+  image.removeAttribute('src');
+  if(previousFocus) previousFocus.focus();
+ }
+ document.querySelectorAll('.profile-image-open').forEach(link=>{
+  link.addEventListener('click',event=>{
+   event.preventDefault();
+   previousFocus=link;
+   image.src=link.getAttribute('href');
+   image.alt=link.textContent.trim()+' — original Raysis company profile page';
+   caption.textContent=link.textContent.trim();
+   viewer.classList.add('is-open');
+   viewer.setAttribute('aria-hidden','false');
+   document.body.classList.add('viewer-open');
+   close.focus();
+  });
+ });
+ close.addEventListener('click',closeViewer);
+ back.addEventListener('click',closeViewer);
+ viewer.addEventListener('click',event=>{if(event.target===viewer)closeViewer();});
+ document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&viewer.classList.contains('is-open'))closeViewer();
+ });
 })();
 </script>
 </body></html>
