@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/sitemap.xml
