@@ -50,6 +50,32 @@ main>section>.wrap{width:min(1160px,90%)}
  .page-dots{display:none}
  .reveal-ready main>section .wrap{opacity:1;transform:none}
 .topbar .wrap{justify-content:center;text-align:center}.nav{padding:10px 0;flex-direction:column}.navlinks{justify-content:center;gap:10px 15px}.navlinks a{font-size:12px}.hero{padding:65px 0}.hero-card img{height:190px}.section{padding:58px 0}.vision-grid,.values,.service-grid,.pictorial,.branch-grid,.footer-grid{grid-template-columns:1fr}.world{grid-template-columns:1fr;padding:26px}.world-mark{display:none}.contact-band .wrap{display:block}.contact-band .btn{margin-top:15px}.floating-wa{right:12px;bottom:12px}}
+
+/* Project gallery */
+.gallery-filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:-10px 0 28px}
+.gallery-filter{border:1px solid #cbdbea;background:#fff;color:var(--navy);border-radius:30px;padding:9px 15px;font-size:12px;font-weight:800;cursor:pointer;transition:all .25s}
+.gallery-filter:hover,.gallery-filter.active{background:var(--navy);border-color:var(--navy);color:#fff;transform:translateY(-2px)}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.project-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:var(--shadow);transition:transform .3s ease,box-shadow .3s ease,opacity .25s}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(8,45,99,.17)}
+.project-card[hidden]{display:none}
+.project-card img{display:block;width:100%;height:220px;object-fit:cover;background:#edf3f8;transition:transform .5s ease}
+.project-card:hover img{transform:scale(1.035)}
+.project-card figcaption{padding:17px 18px 19px;display:grid;gap:5px}
+.project-card figcaption b{font-size:17px;color:var(--navy)}
+.project-card figcaption>span:last-child{font-size:13px;color:var(--muted)}
+.project-type{font-size:10px;letter-spacing:1.1px;text-transform:uppercase;color:#0787bb;font-weight:900}
+.project-card.illustrative{border-style:dashed}
+.project-card.illustrative .project-type{color:#936900}
+.gallery-note{margin:22px 0 0;padding:14px 17px;border-left:4px solid var(--yellow);background:#fff9e8;color:#59677a;font-size:13px;border-radius:5px}
+.profile-pages{margin-top:35px;padding-top:25px;border-top:1px solid var(--line)}
+.profile-pages h3{color:var(--navy);font-size:19px;margin-bottom:5px}
+.profile-pages p{color:var(--muted);font-size:13px}
+.profile-page-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.profile-page-links a{border:1px solid var(--line);border-radius:6px;padding:9px 13px;text-decoration:none;color:var(--navy);font-weight:700;font-size:12px;background:#fff}
+.profile-page-links a:hover{border-color:var(--blue);color:var(--blue)}
+@media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card img{height:205px}}
+@media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-card img{height:230px}.gallery-filters{justify-content:flex-start}.gallery-filter{padding:8px 12px}}
 </style>
 </head>
 <body>
@@ -71,14 +97,35 @@ main>section>.wrap{width:min(1160px,90%)}
 <article class="service"><span class="num">06</span><h3>Finishing & Post-Press</h3><p>The finishing touches that add value and durability.</p><ul><li>Gloss and matte lamination, spot UV, foil stamping and embossing</li><li>Spiral, saddle-stitch and perfect binding</li><li>Die-cutting paper or vinyl into custom shapes</li></ul></article>
 </div></div></section>
 <section class="section soft" id="experience"><div class="wrap"><div class="section-head"><div class="kicker">Track record</div><h2>Selected Client Experience</h2><p>Experience and service delivery described in the Raysis company profile.</p></div><div class="client-panel"><div class="client-copy"><h3>Supporting public-sector and institutional work</h3><p>Raysis has established a track record of service delivery within the Zambian public sector, including corporate branding, professional attire and branded collateral.</p><p>The company profile records work across provincial administrations, the health sector, district-wide CDF projects and political-party branding and printing.</p></div><div class="client-list"><div class="client-item"><b>Provincial Administrations</b><span>Luapula Provincial Administration (Mansa) and Muchinga Provincial Administration (Chinsali).</span></div><div class="client-item"><b>Health Sector</b><span>Professional attire and branded collateral for the Ministry of Health at provincial and district levels.</span></div><div class="client-item"><b>District-wide Coverage</b><span>Materials delivered to all 12 districts of Luapula Province through Constituency Development Fund (CDF) projects.</span></div><div class="client-item"><b>Political-party projects</b><span>Vehicle branding, banner printing and T-shirt printing.</span></div></div></div></div></section>
-<section class="section" id="gallery"><div class="wrap"><div class="section-head"><div class="kicker">Pictorial illustration</div><h2>Our Work and Operations</h2><p>Original pictorial pages from the Raysis company profile, showing examples of projects, services and branch operations.</p></div><div class="pictorial">
-<figure class="picture-card"><img src="raysis-services-creative-printing.jpg" alt="Raysis company profile service illustrations: creative pre-press and commercial digital printing"><figcaption class="pic-caption"><b>Creative, pre-press and commercial printing</b><span>Original service illustrations from the company profile.</span></figcaption></figure>
-<figure class="picture-card"><img src="raysis-services-specialty-finishing.jpg" alt="Raysis company profile service illustrations: large format, signage, specialty printing and finishing"><figcaption class="pic-caption"><b>Large format, signage and finishing</b><span>Original service illustrations from the company profile.</span></figcaption></figure>
-<figure class="picture-card"><img src="raysis-client-experience.jpg" alt="Raysis selected client experience and project photographs"><figcaption class="pic-caption"><b>Selected client experience</b><span>Public-sector, institutional and district-wide project examples.</span></figcaption></figure>
-<figure class="picture-card"><img src="raysis-project-gallery.jpg" alt="Raysis pictorial project gallery showing vehicle branding, branded apparel, banners and CDF branding"><figcaption class="pic-caption"><b>Project gallery</b><span>Vehicle branding, apparel, banners and CDF branding examples.</span></figcaption></figure>
-<figure class="picture-card"><img src="raysis-branch-operations.jpg" alt="Raysis Mansa and Chinsali branch operations from the company profile"><figcaption class="pic-caption"><b>Mansa and Chinsali operations</b><span>Branch information and operations as presented in the profile.</span></figcaption></figure>
-<figure class="picture-card"><img src="raysis-company-promo.jpg" alt="Raysis company promotional profile artwork"><figcaption class="pic-caption"><b>Grow your business with Raysis</b><span>Company promotional artwork and service message.</span></figcaption></figure>
-</div></div></section>
+<section class="section" id="gallery"><div class="wrap"><div class="section-head"><div class="kicker">Raysis portfolio</div><h2>Selected Projects and Capabilities</h2><p>Explore project examples from the company profile alongside illustrative visuals showing the range of services Raysis can provide.</p></div>
+<div class="gallery-filters" role="group" aria-label="Filter gallery">
+<button class="gallery-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+<button class="gallery-filter" type="button" data-filter="government" aria-pressed="false">Government & CDF</button>
+<button class="gallery-filter" type="button" data-filter="vehicles" aria-pressed="false">Vehicle Branding</button>
+<button class="gallery-filter" type="button" data-filter="apparel" aria-pressed="false">Apparel</button>
+<button class="gallery-filter" type="button" data-filter="print" aria-pressed="false">Printing & Signage</button>
+<button class="gallery-filter" type="button" data-filter="events" aria-pressed="false">Events</button>
+<button class="gallery-filter" type="button" data-filter="illustrative" aria-pressed="false">Illustrative Visuals</button>
+</div>
+<div class="project-grid">
+<figure class="project-card" data-category="government"><img loading="lazy" src="project-cdf-dump-truck.jpg" alt="CDF project dump truck branding example"><figcaption><span class="project-type">Government & CDF</span><b>CDF Dump Truck Branding</b><span>Project imagery featured in the Raysis gallery package.</span></figcaption></figure>
+<figure class="project-card" data-category="government"><img loading="lazy" src="project-cdf-monitoring-vehicle.jpg" alt="CDF monitoring vehicle branding example"><figcaption><span class="project-type">Government & CDF</span><b>CDF Monitoring Vehicle</b><span>Vehicle identification and public-sector branding.</span></figcaption></figure>
+<figure class="project-card" data-category="government"><img loading="lazy" src="project-cdf-water-tank.jpg" alt="CDF water tank project image"><figcaption><span class="project-type">Government & CDF</span><b>CDF Water Tank</b><span>Community infrastructure project imagery.</span></figcaption></figure>
+<figure class="project-card" data-category="government"><img loading="lazy" src="project-cdf-water-tanker.jpg" alt="CDF water tanker project image"><figcaption><span class="project-type">Government & CDF</span><b>CDF Water Tanker</b><span>Public-service vehicle and project imagery.</span></figcaption></figure>
+<figure class="project-card" data-category="government"><img loading="lazy" src="project-cdf-facility.jpg" alt="CDF facility branding project image"><figcaption><span class="project-type">Government & CDF</span><b>CDF Facility Branding</b><span>Facility identification and community project visuals.</span></figcaption></figure>
+<figure class="project-card" data-category="vehicles"><img loading="lazy" src="project-institutional-bus-branding.jpg" alt="Institutional bus branding example"><figcaption><span class="project-type">Vehicle Branding</span><b>Institutional Bus Branding</b><span>Large-format vehicle graphics and fleet visibility.</span></figcaption></figure>
+<figure class="project-card" data-category="apparel"><img loading="lazy" src="project-branded-apparel.jpg" alt="Branded apparel project example"><figcaption><span class="project-type">Apparel</span><b>Branded Apparel</b><span>Corporate clothing and promotional wear.</span></figcaption></figure>
+<figure class="project-card" data-category="print"><img loading="lazy" src="project-directional-signage.jpg" alt="Directional signage example"><figcaption><span class="project-type">Printing & Signage</span><b>Directional Signage</b><span>Wayfinding and information displays.</span></figcaption></figure>
+<figure class="project-card" data-category="events"><img loading="lazy" src="project-labour-day-banner.jpg" alt="Labour Day banner project example"><figcaption><span class="project-type">Events</span><b>Labour Day Banner</b><span>Event communication and large-format printing.</span></figcaption></figure>
+<figure class="project-card" data-category="events"><img loading="lazy" src="project-muchinga-expo-banner.jpg" alt="Muchinga Expo banner project example"><figcaption><span class="project-type">Events</span><b>Muchinga Expo</b><span>Exhibition and event branding example.</span></figcaption></figure>
+<figure class="project-card illustrative" data-category="illustrative apparel"><img loading="lazy" src="visual-branded-workwear.jpg" alt="Illustrative corporate workwear and uniform capability"><figcaption><span class="project-type">Illustrative Capability</span><b>Corporate Workwear</b><span>Illustrative visual of branded uniforms and safety apparel.</span></figcaption></figure>
+<figure class="project-card illustrative" data-category="illustrative events"><img loading="lazy" src="visual-event-display.jpg" alt="Illustrative exhibition and event display capability"><figcaption><span class="project-type">Illustrative Capability</span><b>Event Displays</b><span>Illustrative visual of exhibition stands and event graphics.</span></figcaption></figure>
+<figure class="project-card illustrative" data-category="illustrative vehicles"><img loading="lazy" src="visual-fleet-branding.jpg" alt="Illustrative fleet branding capability"><figcaption><span class="project-type">Illustrative Capability</span><b>Fleet Branding</b><span>Illustrative visual of coordinated commercial vehicle graphics.</span></figcaption></figure>
+<figure class="project-card illustrative" data-category="illustrative print"><img loading="lazy" src="visual-large-format-printing.jpg" alt="Illustrative large-format printing capability"><figcaption><span class="project-type">Illustrative Capability</span><b>Large-Format Printing</b><span>Illustrative visual of wide-format print production.</span></figcaption></figure>
+</div>
+<p class="gallery-note"><b>Image note:</b> Project examples and illustrative capability visuals are labelled separately. Illustrative visuals demonstrate service possibilities and are not presented as verified completed client projects.</p>
+<div class="profile-pages"><h3>Original Company Profile Illustrations</h3><p>Browse the original profile pages for additional context on Raysis services, experience and branch operations.</p><div class="profile-page-links"><a href="raysis-client-experience.jpg" target="_blank" rel="noopener">Client Experience</a><a href="raysis-project-gallery.jpg" target="_blank" rel="noopener">Original Project Gallery</a><a href="raysis-services-creative-printing.jpg" target="_blank" rel="noopener">Creative & Printing Services</a><a href="raysis-services-specialty-finishing.jpg" target="_blank" rel="noopener">Specialty & Finishing</a></div></div>
+</div></section>
 <section class="section" id="our-aim"><div class="wrap"><div class="section-head"><div class="kicker">Our Aim</div><h2>Solutions That Help Businesses Grow</h2><p>Three business solutions highlighted in the Raysis company promotional profile.</p></div><div class="service-grid"><article class="service"><span class="num">01</span><h3>Innovative Solution</h3><p>Providing solutions that help businesses increase their position in the market and drive long-term success through memorable brand identities and effective communication.</p></article><article class="service"><span class="num">02</span><h3>Marketing Solution</h3><p>A brand marketing solution that enables businesses to develop, manage and promote their brand to prospects.</p></article><article class="service"><span class="num">03</span><h3>Business Solution</h3><p>A planned approach to shaping the perceptions, emotions and experiences associated with a company, product or service.</p></article></div></div></section>
 <section class="section soft"><div class="wrap"><div class="world"><div><div class="eyebrow">Our worldwide initiative</div><h2>Local presence. Global sourcing mindset.</h2><p>Our “Worldwide” initiative ensures that we are not just local players, but global thinkers, sourcing the best products from international markets to bring home to Zambia. At Raysis General Dealers, we believe that your business’s success is our success. We invite you to partner with us as we continue to move the world, one delivery at a time.</p></div><div class="world-mark">◎</div></div></div></section>
 <section class="section" id="branches"><div class="wrap"><div class="section-head"><div class="kicker">Where to find us</div><h2>Our Branch Operations</h2><p>Contact the branch serving your area.</p></div><div class="branch-grid"><article class="branch"><h3>Mansa Branch</h3><div class="loc">Chilyapa Market, by the traffic lights<br>Mansa, Luapula Province, Zambia</div><p><b>Contact:</b> +260 770 247 490</p><p><b>Email:</b> <a href="mailto:markdivinemapalo1@gmail.com">markdivinemapalo1@gmail.com</a></p><p>Our Mansa branch serves as a strategic hub for the Northern-Western corridor. It features a state-of-the-art warehouse facility and a dedicated customer service team trained to handle large-scale procurement contracts for government and private entities.</p><p><a href="https://wa.me/260770247490" target="_blank" rel="noopener">Chat with Mansa on WhatsApp →</a></p></article><article class="branch"><h3>Chinsali Branch</h3><div class="loc">Opposite SDA Church<br>Chinsali, Muchinga Province, Zambia</div><p><b>Contact:</b> +260 978 991 431</p><p><b>Email:</b> <a href="mailto:Silwimbaraymond00@gmail.com">Silwimbaraymond00@gmail.com</a></p><p>The Chinsali branch is our gateway to the Muchinga region. It focuses on rapid response distribution, ensuring that even the most remote areas have access to essential general dealership products. The branch has been pivotal in our recent regional expansion.</p><p><a href="https://wa.me/260978991431" target="_blank" rel="noopener">Chat with Chinsali on WhatsApp →</a></p></article></div></div></section>
@@ -118,6 +165,25 @@ main>section>.wrap{width:min(1160px,90%)}
  }
  window.addEventListener('scroll',updateProgress,{passive:true});
  updateProgress();
+})();
+</script>
+
+<script>
+(function(){
+ const buttons=[...document.querySelectorAll('.gallery-filter')];
+ const cards=[...document.querySelectorAll('.project-card')];
+ buttons.forEach(button=>button.addEventListener('click',()=>{
+  const filter=button.dataset.filter;
+  buttons.forEach(item=>{
+   const active=item===button;
+   item.classList.toggle('active',active);
+   item.setAttribute('aria-pressed',String(active));
+  });
+  cards.forEach(card=>{
+   const categories=(card.dataset.category||'').split(' ');
+   card.hidden=filter!=='all'&&!categories.includes(filter);
+  });
+ }));
 })();
 </script>
 </body></html>
