@@ -35,4 +35,29 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>\n    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/services/</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n</urlset>
+  <url>\n    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/services/</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n  <url>
+    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/business-card-printing-mansa/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/stickers-vinyl-printing-mansa/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/corporate-uniforms-workwear-zambia/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/embroidery-branding-zambia/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/shop-signage-mansa/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
