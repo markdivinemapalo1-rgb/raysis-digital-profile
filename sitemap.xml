@@ -35,4 +35,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-</urlset>
+  <url>\n    <loc>https://markdivinemapalo1-rgb.github.io/raysis-digital-profile/services/</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n</urlset>
